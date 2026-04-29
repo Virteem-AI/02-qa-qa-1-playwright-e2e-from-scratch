@@ -1,10 +1,25 @@
-# QA-1 - Playwright E2E from Scratch
+# Starter repo - QA-1
 
-This exercise creates Python Playwright end-to-end tests for the TaskFlow web application.
+TaskFlow mini-application to test with Playwright for Python.
 
-Files:
+## Setup
 
-- `INSTALLATION.md`: prerequisites and setup.
-- `GUIDE.md`: step-by-step exercise instructions.
-- `SCRIPT_VIDEO.md`: French script for the illustration video.
-- `repo/`: starter repository.
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+playwright install chromium
+python app.py
+```
+
+Then open `http://localhost:5000`.
+
+## To Create During the Exercise
+
+- `tests/test_e2e.py`
+
+## Verification Command
+
+```bash
+pytest tests/test_e2e.py -v
+```
